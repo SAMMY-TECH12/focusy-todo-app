@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - TaskMaster</title>
+    <link rel="stylesheet" href="output.css"> 
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Outfit', sans-serif; } </style>
+</head>
+<body class="bg-[#0d1117] text-white h-screen flex overflow-hidden">
+
+    <aside class="w-64 bg-[#1C2128] border-r border-white/5 flex flex-col p-6 hidden md:flex">
+        <div class="flex items-center gap-3 mb-10">
+            <div class="w-8 h-8 rounded-lg bg-[#2643C4] flex items-center justify-center font-bold text-white">T</div>
+            <h1 class="text-xl font-bold tracking-wide">TaskMaster</h1>
+        </div>
+        <nav class="flex-1 space-y-2">
+            <a href="index.html" class="flex items-center gap-4 p-3 text-[#8B949E] hover:text-white hover:bg-white/5 rounded-2xl transition-all">
+                <span>🏠</span> Home
+            </a>
+            <a href="task.html" class="flex items-center gap-4 p-3 text-[#8B949E] hover:text-white hover:bg-white/5 rounded-2xl transition-all">
+                <span>📅</span> Calendar
+            </a>
+            <a href="#" class="flex items-center gap-4 p-3 bg-white/10 rounded-2xl text-white font-medium">
+                <span>📊</span> Analytics
+            </a>
+        </nav>
+    </aside>
+
+    <main class="flex-1 overflow-y-auto p-8">
+        <header class="mb-8">
+            <h2 class="text-3xl font-bold">Your Productivity</h2>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-[#1C2128] p-6 rounded-3xl border border-white/5">
+                <div class="text-[#8B949E] text-sm mb-1">Focus Time</div>
+                <div class="text-3xl font-bold">4h 30m</div>
+            </div>
+            <div class="bg-[#1C2128] p-6 rounded-3xl border border-white/5">
+                <div class="text-[#8B949E] text-sm mb-1">Tasks Completed</div>
+                <div class="text-3xl font-bold">12</div>
+            </div>
+            <div class="bg-[#1C2128] p-6 rounded-3xl border border-white/5">
+                <div class="text-[#8B949E] text-sm mb-1">Weekly Streak</div>
+                <div class="text-3xl font-bold text-orange-400">🔥 5 Days</div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-[#1C2128] p-6 rounded-3xl border border-white/5">
+                <h3 class="font-bold mb-4">Daily Focus</h3>
+                <div class="relative h-64">
+                    <canvas id="weeklyChart"></canvas>
+                </div>
+            </div>
+            <div class="bg-[#1C2128] p-6 rounded-3xl border border-white/5">
+                <h3 class="font-bold mb-4">Task Completion</h3>
+                <div class="relative h-64 flex justify-center">
+                    <canvas id="completionChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="main.js"></script>
+</body>
+</html>

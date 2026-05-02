@@ -1,0 +1,103 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="output.css"> 
+    
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Outfit', sans-serif; } </style>
+    <style>
+  /* The starting state for the animation */
+  .fade-in-up {
+    opacity: 0;
+    animation: fadeInUp 1s ease-out forwards;
+  }
+
+  /* Optional: Delays to make things slide up one after the other */
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-400 { animation-delay: 0.4s; }
+
+  /* The actual movement */
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(40px); /* Starts 40 pixels lower */
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0); /* Ends at its normal position */
+    }
+  }
+</style>
+ </head>
+<body class="bg-[#111111] min-h-screen text-white antialiased">
+  <!-- Put this right inside your <body> tag, at the very top -->
+<nav class="fixed top-0 w-full z-50 bg-[#111111]/80 backdrop-blur-md border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    
+    <!-- 1. The Logo -->
+    <a href="#" class="text-xl font-bold tracking-tighter text-white flex items-center gap-2">
+      <!-- Optional simple circle logo -->
+      <div class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#FF512F] to-[#DD2476]"></div>
+      Focusy
+    </a>
+
+    <!-- 2. The Middle Links (Hidden on small phone screens) -->
+    <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-400">
+      <a href="#" class="hover:text-white transition-colors duration-200">Features</a>
+      <a href="#" class="hover:text-white transition-colors duration-200">Pricing</a>
+      <a href="#" class="hover:text-white transition-colors duration-200">Blog</a>
+    </div>
+
+    <!-- 3. The Right Side Buttons -->
+    <div class="flex items-center space-x-6">
+      <a href="#" class="hidden md:block text-sm font-medium text-gray-400 hover:text-white transition-colors">
+        Log in
+      </a>
+      
+      <!-- The main Call-to-Action button -->
+      <button class="text-sm font-semibold bg-white text-black px-5 py-2 rounded-full hover:bg-gray-200 transition-colors">
+        Sign up
+      </button>
+    </div>
+
+  </div>
+</nav>
+ 
+
+
+  <!-- <div class="text-center">
+  <h1 class="text-5xl font-bold tracking-tight text-white md:text-7xl">
+    Tasks, notes, and plans. <br />
+    
+    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#FF512F] to-[#DD2476]">
+      Finally in one app.
+    </span>
+  </h1>
+
+  <p class="mt-6 text-lg text-gray-400 max-w-2xl mx-auto">
+    The to-do list app for tasks, priorities, and notes — all in one fast, 
+    beautiful workspace you'll actually enjoy using.
+  </p>
+</div> -->
+
+<div class="text-center mt-[9rem]">
+<h1 class="fade-in-up text-5xl font-bold tracking-tight text-white md:text-7xl">
+  Tasks, notes, and plans.
+</h1>
+
+<p class="fade-in-up delay-200 mt-6 text-lg text-gray-400 max-w-2xl mx-auto">
+  The to-do list app for tasks, priorities, and notes — all in one fast, 
+    beautiful workspace you'll actually enjoy using.
+</p>
+
+<button onclick="window.location.href='task.html'" class="fade-in-up delay-400 mt-8 rounded-full bg-gradient-to-r from-orange-400 to-pink-500 px-8 py-3 text-white">
+  Start your free trial
+</button>
+
+</div>
+</body>
+ </html>

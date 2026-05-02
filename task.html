@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+
+        <style>
+  /* The starting state for the animation */
+  .fade-in-up {
+    opacity: 0;
+    animation: fadeInUp 1s ease-out forwards;
+  }
+
+  /* Optional: Delays to make things slide up one after the other */
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-400 { animation-delay: 0.4s; }
+
+  /* The actual movement */
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(40px); /* Starts 40 pixels lower */
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0); /* Ends at its normal position */
+    }
+  }
+</style>
+</head>
+<body class="bg-[#111111] min-h-screen text-white antialiased flex">
+     <!-- LEFT SIDEBAR -->
+  <aside class="w-64 border-r border-white/10 p-6 hidden md:flex flex-col">
+    <div class="text-xl font-bold tracking-tighter mb-10 flex items-center gap-2">
+      <!-- Logo circle -->
+      <div class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#FF512F] to-[#DD2476]"></div>
+      Focusy
+    </div>
+    
+    <nav class="space-y-2 flex flex-col">
+      <a href="#" class="block px-4 py-2 bg-white/10 rounded-lg font-medium">My Tasks</a>
+      <a href="#" class="block px-4 py-2 text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition">Calendar</a>
+       <a href="index.html" class="block px-4 py-2 text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition">Home</a>
+        <a href="#" class="block px-4 py-2 text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition">Analytics</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 p-8 md:p-12 max-w-4xl fade-in-up">
+    
+    <!-- Header Area -->
+    <header class="flex justify-between items-center">
+      <div>
+        <h1 class="text-3xl font-bold mb-4">My Tasks</h1>
+        <p class="text-gray-400 mt-1">Today's Focus</p>
+      </div>
+      
+      <a href="ongoing.html" class="bg-white/10 text-white px-4 py-2 rounded-md hover:bg-white/20 transition-colors text-sm font-medium">View Ongoing</a>
+    </header>
+
+<div>
+     <div class="mt-16 flex gap-12">
+     <div>
+      <h2 class="text-xl font-bold text-white mb-2">Task Name</h2>
+      <input type="text" id="task-name" class="border flex-1 border-gray-300 text-black rounded-md px-4 py-2 Focus:outline-none focus:ring-2
+      focus:ring-blue-500 focus:border-transparent w-full ">
+    </div>
+
+     <div>
+      <h2 class="text-xl font-bold text-white mb-2">Date</h2>
+      <input type="text" id="date-el" class="border flex-1 border-gray-300 text-black  rounded-md px-4 py-2 Focus:outline-none focus:ring-2
+      focus:ring-blue-500 focus:border-transparent w-full">
+    </div>
+    </div>
+
+    <!-- TIME INPUT ROW -->
+    <div class="mt-8">
+      <h3 class="text-xl font-bold text-white mb-2">Time</h3>
+      
+      <!-- Flex container to align the boxes and the word "to" -->
+      <div class="flex items-center gap-4 w-full md:w-2/3">
+        
+        <!-- Start Time Box -->
+        <input 
+          type="time" 
+          value="09:00"
+          id="taskStartTime"
+          class="flex-1 border border-gray-300 rounded-md px-4 py-2 text-black focus:outline-none focus:ring-blue-500 focus:border-transparent cursor-pointer"
+        >
+        
+        <!-- The "to" divider -->
+        <span class="text-gray-400 font-medium">to</span>
+        
+        <!-- End Time Box -->
+        <input 
+          type="time" 
+          value="10:20"
+          id="taskEndTime"
+          class="flex-1 border border-gray-300 rounded-md px-4 py-2 text-black focus:outline-none focus:ring-blue-500 focus:border-transparent cursor-pointer"
+        >
+        
+      </div>
+    </div>
+
+
+    <div class="mt-8">
+    <h3 class="text-xl font-bold text-white mb-2">Description</h3>
+    <input type="text" id="add-description" class="border flex-1 text-black border-gray-300  rounded-md px-4 py-2 Focus:outline-none focus:ring-2
+      focus:ring-blue-500 focus:border-transparent w-full">
+
+
+    </div>
+
+   <button onclick="window.location.href='task.html'" id="create-task" class="fade-in-up delay-400 mt-8 rounded-md font-bold bg-gradient-to-r from-orange-400 to-pink-500 px-14 py-3 text-white">
+  + Create Task
+</button>
+    </main>
+
+   
+    
+</body>
+<script src="index.js"></script>
+</html>

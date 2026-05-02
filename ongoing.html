@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ongoing Tasks</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#111111] min-h-screen text-white antialiased flex">
+
+  <!-- LEFT SIDEBAR (Static HTML) -->
+  <aside class="w-64 border-r border-white/10 p-6 hidden md:flex flex-col">
+    <div class="text-xl font-bold tracking-tighter mb-10 flex items-center gap-2">
+      <div class="w-6 h-6 rounded-full bg-gradient-to-tr from-[#FF512F] to-[#DD2476]"></div>
+      focusy
+    </div>
+    <nav class="flex flex-col gap-2 mt-8">
+      <a href="task.html" class="block px-4 py-2 text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition">Create Task</a>
+      <a href="ongoing.html" class="block px-4 py-2 bg-white/10 rounded-lg font-medium text-white">View Ongoing</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 p-8 md:p-12 max-w-4xl fade-in-up">
+    
+    <!-- Header (Static HTML) -->
+    <header class="flex justify-between items-center mb-10">
+      <div>
+        <h1 class="text-3xl font-bold">My Tasks</h1>
+        <p class="text-gray-400 mt-1">Today's Focus</p>
+      </div>
+    </header>
+
+    <!-- Tabs (Static HTML) -->
+    <div class="flex space-x-1 bg-zinc-900 p-1 rounded-lg w-fit mb-8 border border-white/10">
+      <button class="px-6 py-1.5 bg-[#111111] rounded-md shadow-sm font-medium text-white">Ongoing</button>
+      <button class="px-6 py-1.5 text-gray-400 hover:text-white transition-colors font-medium">Finished</button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- THIS IS THE MAGIC EMPTY SHELF FOR YOUR JS! -->
+    <!-- ========================================== -->
+    <div id="taskListContainer" class="space-y-4">
+        <!-- It is completely empty in the HTML! -->
+        <!-- Your index.js will magically inject the cards right here -->
+    </div>
+
+  </main>
+
+  <!-- Don't forget to link your JavaScript file at the bottom! -->
+  <script src="index.js"></script>
+</body>
+</html>
